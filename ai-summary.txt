@@ -1,0 +1,9 @@
+Author: Eric
+
+Feature: AI Email Summary
+
+The AI should extract:
+1. Course code
+2. Assignment name
+3. Deadline
+4. Required actions
