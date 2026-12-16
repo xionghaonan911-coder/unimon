@@ -7,3 +7,4 @@ An AI-powered campus assistant for university students.
 - Deadline Tracking
 - Daily Tasks
 - Virtual Pet System
+- Demo Deadline due 12/29
